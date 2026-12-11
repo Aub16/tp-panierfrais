@@ -18,5 +18,25 @@
     "expérience : EAV, 4 critère(s) (ms)": 6.279,
     "expérience : table large, 4 critère(s) (ms)": 3.748,
     "expérience : produits trouvés, 4 critère(s)": 77
+  },
+  "etape 2": {
+    "achat naïf : ventes confirmées pour 10 unités": 39,
+    "achat atomique : ventes confirmées pour 10 unités": 10,
+    "lecture d'une fiche, 1 client, p95 (ms)": 0.571,
+    "lecture d'une fiche, 16 clients, p95 (ms)": 0.705,
+    "lecture d'une fiche, 16 clients, débit (par s)": 28092,
+    "expérience : 1 clients, p95 (ms)": 0.626,
+    "expérience : 1 clients, débit (par s)": 2315,
+    "expérience : 2 clients, p95 (ms)": 0.578,
+    "expérience : 2 clients, débit (par s)": 4791,
+    "expérience : 4 clients, p95 (ms)": 0.604,
+    "expérience : 4 clients, débit (par s)": 9154,
+    "expérience : 8 clients, p95 (ms)": 0.704,
+    "expérience : 8 clients, débit (par s)": 15493,
+    "expérience : 16 clients, p95 (ms)": 0.88,
+    "expérience : 16 clients, débit (par s)": 27048,
+    "expérience : 32 clients, p95 (ms)": 1.84,
+    "expérience : 32 clients, débit (par s)": 41956,
+    "expérience : nombre de clients où le p95 double": 32
   }
 }
