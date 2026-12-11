@@ -1,0 +1,25 @@
+# Complément de docker-compose.yml : le service « runner » exécute td et les notebooks à côté des bases.
+#   docker compose -f docker-compose.yml -f outils/compose.runner.yml run --rm runner python ...
+# Le runner joint les bases par le réseau td : les ports publiés sur le poste ne servent pas, et sont retirés
+# (« !reset ») pour ne pas entrer en conflit avec un serveur local (par exemple un MongoDB déjà installé sur 27017).
+services:
+  postgres: {ports: !reset []}
+  mongo: {ports: !reset []}
+  redis: {ports: !reset []}
+  neo4j: {ports: !reset []}
+  cassandra1: {ports: !reset []}
+
+  runner:
+    build: {context: ., dockerfile: outils/Dockerfile.runner}
+    profiles: [runner]
+    volumes:
+      - .:/work
+      - /var/run/docker.sock:/var/run/docker.sock     # étape 4 : arrêter puis relancer le nœud Cassandra 3
+    environment:
+      BDA_LOGIN: ${BDA_LOGIN:-aub16}
+      BDA_PG_DSN: host=172.30.0.2 port=5432 user=bda password=bda dbname=panierfrais
+      BDA_MONGO_URI: mongodb://172.30.0.3:27017
+      BDA_REDIS_URL: redis://172.30.0.4:6379/0
+      BDA_NEO4J_URI: bolt://172.30.0.5:7687
+      BDA_CASSANDRA_HOTES: 172.30.0.11
+    networks: {td: {ipv4_address: 172.30.0.100}}

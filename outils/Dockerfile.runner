@@ -1,0 +1,7 @@
+# Python du projet dans un conteneur Linux, sur le réseau des bases : sert quand Python ne joint pas les bases depuis
+# le poste (Docker Desktop sans intégration WSL), et garde le « fork » dont td.mesure.charge a besoin.
+FROM python:3.13-slim
+ENV CASS_DRIVER_NO_EXTENSIONS=1 PIP_NO_CACHE_DIR=1 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+COPY requirements.txt /tmp/requirements.txt
+RUN pip install -r /tmp/requirements.txt ipykernel docker
+WORKDIR /work

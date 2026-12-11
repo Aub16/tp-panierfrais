@@ -1,0 +1,22 @@
+{
+  "etape 1": {
+    "ventes confirmées (10 unités, 50 acheteurs)": 10,
+    "table large : colonnes d'attributs": 18,
+    "table large : cases vides (%)": 77.8,
+    "recherche à 3 critères, table large (ms)": 3.717,
+    "recherche à 3 critères, EAV (ms)": 3.156,
+    "jointures en EAV pour 3 critères": 3,
+    "expérience : EAV, 1 critère(s) (ms)": 5.0,
+    "expérience : table large, 1 critère(s) (ms)": 3.757,
+    "expérience : produits trouvés, 1 critère(s)": 997,
+    "expérience : EAV, 2 critère(s) (ms)": 3.58,
+    "expérience : table large, 2 critère(s) (ms)": 3.601,
+    "expérience : produits trouvés, 2 critère(s)": 417,
+    "expérience : EAV, 3 critère(s) (ms)": 3.179,
+    "expérience : table large, 3 critère(s) (ms)": 3.667,
+    "expérience : produits trouvés, 3 critère(s)": 89,
+    "expérience : EAV, 4 critère(s) (ms)": 6.279,
+    "expérience : table large, 4 critère(s) (ms)": 3.748,
+    "expérience : produits trouvés, 4 critère(s)": 77
+  }
+}
